@@ -22,10 +22,13 @@ I am a 20-year-old Systems Engineering student at **Universidad Adventista de Bo
 
 ### 📊 My GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlvaroRiveraCarhuani&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=AlvaroRiveraCarhuani&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlvaroRiveraCarhuani&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800)
-
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AlvaroRiveraCarhuani&layout=compact&theme=tokyonight" alt="Top Langs" />
+</p>
 
 ---
 
