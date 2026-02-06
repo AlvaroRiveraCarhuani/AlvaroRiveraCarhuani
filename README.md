@@ -18,6 +18,7 @@ I am a 20-year-old Systems Engineering student at **Universidad Adventista de Bo
 ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+---
 
 ### 📂 Featured Projects
 
