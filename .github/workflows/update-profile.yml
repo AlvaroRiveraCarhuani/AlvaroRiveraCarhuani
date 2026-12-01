@@ -1,0 +1,44 @@
+name: Update profile banners
+
+on:
+  schedule:
+    # 10:00 UTC = 06:00 in Bolivia (UTC-4)
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-banners
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+
+      - name: Generate banners from the GitHub API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: go run ./cmd/gen
+
+      - name: Commit if the assets changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- assets/; then
+            echo "assets/ is unchanged — nothing to commit."
+            exit 0
+          fi
+          git add assets/
+          git commit -m "chore: refresh profile banners"
+          git push

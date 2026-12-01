@@ -1,34 +1,48 @@
-# Hi there, I'm Alvaro Rivera 👋 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
+  <img src="assets/terminal-light.svg" alt="Terminal window: cat profile.yml — role Backend and Full-Stack Developer; focus Linux services, containers and enterprise web; stack C#, .NET 8, Go, Angular, Python FastAPI; infra Docker, Linux, Traefik, PostgreSQL, SQL Server; flagship SOLV, an on-premise virtual lab orchestrator.">
+</picture>
 
-### Backend Engineer | DevOps Enthusiast | Systems Engineering Student @UAB
+Backend and full-stack developer based in Cochabamba, Bolivia. I build enterprise web systems on
+.NET and Angular, and Linux-first services in Go and Python — from container orchestration to the
+interfaces on top of it.
 
-I am a 20-year-old Systems Engineering student at **Universidad Adventista de Bolivia (UAB)**, currently in my final year. I specialize in building scalable backend architectures and automating infrastructure environments. I apply **Kaizen** principles to my workflow to ensure continuous improvement in every project I develop.
+## Selected Work
+
+- **[SOLV](https://github.com/AlvaroRiveraCarhuani/SOLV_PG)** — On-premise multi-tenant virtual lab
+  orchestrator and automated virtual judge built with Hexagonal Architecture in Go, Docker Engine
+  SDK (`cgroups v2`), Traefik v3, PostgreSQL 18, and Angular 22.
+- **[SOLV Server Tracker](https://github.com/AlvaroRiveraCarhuani/server_tracker)** — Hybrid CLI/TUI
+  container observability agent in Go (`Bubbletea`, Docker SDK) shipping metrics to a FastAPI
+  control plane, TimescaleDB, and Telegram alerts.
+- **CoStream** ([API](https://github.com/AlvaroRiveraCarhuani/CoStream-Api) · [Web](https://github.com/AlvaroRiveraCarhuani/CoStream-Web)) — Live video
+  streaming and real-time collaboration web app built with NestJS, Angular, Prisma, PostgreSQL,
+  Socket.io, and LiveKit.
+- **IATec (Internship, Apr–Jun 2026)** — Evolutionary maintenance of **TimesheetNet** (schedules,
+  permissions, RDLC attendance reports) and full implementation/internal deployment of
+  **PulseBoard** using C#, .NET 8, Entity Framework Core, SQL Server, and Angular 19.
+
+<details>
+<summary>Technical Stack</summary>
+
+**Backend**
+C# / .NET 8 (Entity Framework Core), Go (net/http, sqlx), Python (FastAPI, Flask),
+TypeScript (NestJS), REST APIs, JWT, RBAC.
+
+**Frontend**
+Angular 19/22 (standalone components, Signals), TypeScript, React, HTML/CSS.
+
+**Databases**
+SQL Server, PostgreSQL 18, TimescaleDB, MySQL, RDLC reporting.
+
+**Infrastructure / DevOps**
+Docker, Docker Compose, Linux (cgroups v2), Traefik v3, Git, GitHub Actions (CI/CD).
+
+</details>
 
 ---
 
-### 🛠️ Tech Stack & Tools
+[Email](mailto:alvaro.regulo.rivera@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alvaro-riverac)
 
-**Languages & Frameworks:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-
-**Infrastructure & Databases:**
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-### 📂 Featured Projects
-
-* **Server Tracker:** Proactive monitoring tool built with **FastAPI** microservices and **Docker** orchestration.
-* **Sports Courses Platform:** Full-stack system featuring secure **JWT** authentication and **RBAC** access control.
-* **Secure File Uploader:** Solution for safe cloud uploads integrated with **AWS** and **FastAPI**.
-
----
-
-### Let's Connect!
-* **Location:** Cochabamba, Bolivia 🇧🇴
-
-*"The only way to do great work is to love what you do."*
+<sub>Banners are generated in Go from the GitHub API and refreshed daily by GitHub Actions.</sub>
