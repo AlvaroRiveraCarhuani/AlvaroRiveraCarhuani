@@ -1,23 +1,23 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" alt="Alvaro Rivera — Full-Stack and Backend Developer (.NET 8, Go, Angular, Docker), Cochabamba, Bolivia, remote LATAM or hybrid, open to work.">
+  <img src="assets/hero-dark.svg" alt="Alvaro Rivera — Full-Stack and Backend Developer (.NET 8, Go, Angular, Docker), Cochabamba, Bolivia, remote LATAM or hybrid, open to work.">
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alvaro-riverac"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=0A66C2" alt="LinkedIn"></a>
-  <a href="mailto:alvaro.regulo.rivera@gmail.com"><img src="https://img.shields.io/badge/alvaro.regulo.rivera%40gmail.com-161b22?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/alvaro-riverac"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="28"></a>
+  <a href="mailto:alvaro.regulo.rivera@gmail.com"><img src="https://img.shields.io/badge/alvaro.regulo.rivera%40gmail.com-161b22?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" alt="Email" height="28"></a>
 </p>
 
 ### Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,go,angular,ts,py,fastapi,nestjs,docker,linux,postgres,git&amp;perline=12&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,go,angular,ts,py,fastapi,nestjs,docker,linux,postgres,git&amp;perline=12&amp;theme=light">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,go,angular,ts,py,fastapi,nestjs,docker,linux,postgres,git&amp;perline=12&amp;theme=light" alt="C#, .NET, Go, Angular, TypeScript, Python, FastAPI, NestJS, Docker, Linux, PostgreSQL, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cgo%2Cangular%2Cts%2Cpy%2Cfastapi%2Cnestjs%2Cdocker%2Clinux%2Cpostgres%2Cgit%2Cgithubactions&amp;perline=13&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cgo%2Cangular%2Cts%2Cpy%2Cfastapi%2Cnestjs%2Cdocker%2Clinux%2Cpostgres%2Cgit%2Cgithubactions&amp;perline=13&amp;theme=light">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,go,angular,ts,py,fastapi,nestjs,docker,linux,postgres,git,githubactions&amp;perline=13&amp;theme=dark" alt="C#, .NET, Go, Angular, TypeScript, Python, FastAPI, NestJS, Docker, Linux, PostgreSQL, Git, GitHub Actions">
 </picture>
 
-<sub>SQL Server · Entity Framework Core · Traefik v3 · TimescaleDB · GitHub Actions · RDLC reporting</sub>
+<sub>SQL Server · Entity Framework Core · Traefik v3 · TimescaleDB · RDLC reporting</sub>
 
 ### Featured Work
 
