@@ -1,29 +1,51 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img src="assets/terminal-light.svg" alt="Terminal window running cat profile.yml: role Backend and Full-Stack Developer; focus Linux services, containers and enterprise web (.NET / Go); stack C# .NET 8, Go 1.26, Angular, Python FastAPI; infra Docker, Linux, Traefik v3, PostgreSQL, SQL Server; flagship SOLV, an on-premise virtual lab orchestrator. A language bar shows Go 39%, TypeScript 27%, JavaScript 12%, HTML 9%, SCSS 8%.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" alt="Alvaro Rivera — Full-Stack and Backend Developer (.NET 8, Go, Angular, Docker), Cochabamba, Bolivia, remote LATAM or hybrid, open to work.">
 </picture>
 
-<sub><a href="https://www.linkedin.com/in/alvaro-riverac">in/alvaro-riverac</a> · <a href="mailto:alvaro.regulo.rivera@gmail.com">alvaro.regulo.rivera@gmail.com</a></sub>
+<p align="center">
+  <a href="https://www.linkedin.com/in/alvaro-riverac"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=0A66C2" alt="LinkedIn"></a>
+  <a href="mailto:alvaro.regulo.rivera@gmail.com"><img src="https://img.shields.io/badge/alvaro.regulo.rivera%40gmail.com-161b22?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" alt="Email"></a>
+</p>
 
-### Selected Work
+### Tech Stack
 
-- ![](assets/proj-solv.svg) **[SOLV](https://github.com/AlvaroRiveraCarhuani/SOLV_PG)** — On-premise multi-tenant virtual lab orchestrator with an automated virtual judge; Hexagonal Architecture and `cgroups v2` isolation for untrusted workloads.<br><sub>Go · Docker Engine SDK · Traefik v3 · PostgreSQL 18 · Angular 22</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,go,angular,ts,py,fastapi,nestjs,docker,linux,postgres,git&amp;perline=12&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,go,angular,ts,py,fastapi,nestjs,docker,linux,postgres,git&amp;perline=12&amp;theme=light">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,go,angular,ts,py,fastapi,nestjs,docker,linux,postgres,git&amp;perline=12&amp;theme=light" alt="C#, .NET, Go, Angular, TypeScript, Python, FastAPI, NestJS, Docker, Linux, PostgreSQL, Git">
+</picture>
 
-- ![](assets/proj-tracker.svg) **[SOLV Server Tracker](https://github.com/AlvaroRiveraCarhuani/server_tracker)** — Hybrid CLI/TUI container observability agent with metric shipping and Telegram alerts.<br><sub>Go · Bubbletea · Docker SDK · FastAPI · TimescaleDB</sub>
+<sub>SQL Server · Entity Framework Core · Traefik v3 · TimescaleDB · GitHub Actions · RDLC reporting</sub>
 
-- ![](assets/proj-stream.svg) **[CoStream API](https://github.com/AlvaroRiveraCarhuani/CoStream-Api) / [Web](https://github.com/AlvaroRiveraCarhuani/CoStream-Web)** — Live video streaming and real-time collaboration.<br><sub>NestJS · Angular · Prisma · PostgreSQL · Socket.io · LiveKit</sub>
+### Featured Work
 
-- ![](assets/proj-enterprise.svg) **IATec — TimesheetNet & PulseBoard** — Internship (Apr–Jun 2026): evolutionary maintenance of schedules, permissions and RDLC reports; full PulseBoard implementation and internal deployment.<br><sub>C# · .NET 8 · EF Core · SQL Server · Angular 19</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/proj-solv.svg" width="18" height="18" alt=""> <strong><a href="https://github.com/AlvaroRiveraCarhuani/SOLV_PG">SOLV</a></strong><br>
+      Multi-tenant virtual lab orchestrator with an automated virtual judge and <code>cgroups v2</code> isolation.<br>
+      <sub>Go · Docker Engine SDK · Traefik v3 · PostgreSQL 18 · Angular 22</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/proj-tracker.svg" width="18" height="18" alt=""> <strong><a href="https://github.com/AlvaroRiveraCarhuani/server_tracker">SOLV Server Tracker</a></strong><br>
+      Hybrid CLI/TUI container observability agent that ships metrics and Telegram alerts.<br>
+      <sub>Go · Bubbletea · Docker SDK · FastAPI · TimescaleDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/proj-stream.svg" width="18" height="18" alt=""> <strong><a href="https://github.com/AlvaroRiveraCarhuani/CoStream-Api">CoStream</a></strong> (<a href="https://github.com/AlvaroRiveraCarhuani/CoStream-Api">API</a> · <a href="https://github.com/AlvaroRiveraCarhuani/CoStream-Web">Web</a>)<br>
+      Live video streaming and real-time collaboration, from the API to the web client.<br>
+      <sub>NestJS · Angular · Prisma · PostgreSQL · Socket.io · LiveKit</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/proj-enterprise.svg" width="18" height="18" alt=""> <strong>IATec — Internship (Apr–Jun 2026)</strong><br>
+      TimesheetNet maintenance plus the full PulseBoard build, deployed on internal servers.<br>
+      <sub>C# · .NET 8 · EF Core · SQL Server · Angular 19</sub>
+    </td>
+  </tr>
+</table>
 
-<details>
-<summary><strong>Technical Stack</strong></summary>
-
-- **Backend** — C# / .NET 8 (Entity Framework Core), Go (net/http, sqlx), Python (FastAPI, Flask), TypeScript (NestJS), REST APIs, JWT, RBAC
-- **Frontend** — Angular 19/22 (standalone components, Signals), TypeScript, React, HTML/CSS
-- **Data** — SQL Server, PostgreSQL 18, TimescaleDB, MySQL, RDLC reporting
-- **Infrastructure** — Docker, Docker Compose, Linux (cgroups v2), Traefik v3, Git, GitHub Actions (CI/CD)
-
-</details>
-
-<sub>The terminal panel is generated in pure Go from the GitHub REST API and refreshed daily by GitHub Actions.</sub>
+<sub>Banner generated in pure Go from the GitHub REST API and refreshed daily by GitHub Actions.</sub>
