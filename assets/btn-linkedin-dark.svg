@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 179 32" width="179" height="32" role="img" aria-label="in/alvaro-riverac"
+     font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace">
+  <rect x="0.75" y="0.75" width="177.7" height="30.5" rx="6" fill="#1e1e2e" stroke="#313244" stroke-width="1.5"/>
+  <g transform="translate(14.0 9.0)"><circle cx="2.6" cy="2.6" r="1.6" fill="#89b4fa"/><g stroke="#89b4fa" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M2.6 6.2v6.4"/><path d="M7.4 12.6V9.2c0-1.7 1.2-2.9 2.9-2.9s2.9 1.2 2.9 2.9v3.4"/></g></g>
+  <text x="36.0" y="20.4" fill="#cdd6f4" font-size="12.5" xml:space="preserve">in/alvaro-riverac</text>
+</svg>

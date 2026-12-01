@@ -28,6 +28,7 @@ jobs:
       - name: Generate banners from the GitHub API
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: go run ./cmd/gen
 
       - name: Commit if the assets changed
@@ -35,7 +36,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- assets/; then
+          if [ -z "$(git status --porcelain -- assets/)" ]; then
             echo "assets/ is unchanged — nothing to commit."
             exit 0
           fi
