@@ -35,23 +35,23 @@
   <clipPath id="bar"><rect x="32" y="128" width="776" height="8" rx="4"/></clipPath>
   <g clip-path="url(#bar)">
     <rect x="32" y="128" width="776" height="8" fill="#30363d" opacity=".45"/>
-    <rect x="32.00" y="128" width="310.47" height="8" fill="#00ADD8"/>
-    <rect x="344.47" y="128" width="220.60" height="8" fill="#3178c6"/>
-    <rect x="567.06" y="128" width="98.04" height="8" fill="#f1e05a"/>
-    <rect x="667.11" y="128" width="73.53" height="8" fill="#e34c26"/>
-    <rect x="742.64" y="128" width="65.36" height="8" fill="#c6538c"/>
+    <rect x="32.00" y="128" width="296.00" height="8" fill="#00ADD8"/>
+    <rect x="330.00" y="128" width="232.00" height="8" fill="#3178c6"/>
+    <rect x="564.00" y="128" width="88.00" height="8" fill="#f1e05a"/>
+    <rect x="654.00" y="128" width="88.00" height="8" fill="#e34c26"/>
+    <rect x="744.00" y="128" width="64.00" height="8" fill="#c6538c"/>
   </g>
 
   <circle cx="35.2" cy="158" r="3.2" fill="#00ADD8"/>
-  <text class="small" x="43.0" y="162">Go 38%</text>
+  <text class="small" x="43.0" y="162">Go 37%</text>
   <circle cx="108.5" cy="158" r="3.2" fill="#3178c6"/>
-  <text class="small" x="116.3" y="162">TypeScript 27%</text>
+  <text class="small" x="116.3" y="162">TypeScript 29%</text>
   <circle cx="236.9" cy="158" r="3.2" fill="#f1e05a"/>
-  <text class="small" x="244.7" y="162">JavaScript 12%</text>
+  <text class="small" x="244.7" y="162">JavaScript 11%</text>
   <circle cx="365.3" cy="158" r="3.2" fill="#e34c26"/>
-  <text class="small" x="373.1" y="162">HTML 9%</text>
-  <circle cx="449.4" cy="158" r="3.2" fill="#c6538c"/>
-  <text class="small" x="457.2" y="162">SCSS 8%</text>
+  <text class="small" x="373.1" y="162">HTML 11%</text>
+  <circle cx="456.5" cy="158" r="3.2" fill="#c6538c"/>
+  <text class="small" x="464.3" y="162">SCSS 8%</text>
   <text class="small" x="808" y="162" text-anchor="end">13 repos · latest Rumbo</text>
 
 </svg>
